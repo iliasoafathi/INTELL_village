@@ -1,0 +1,27 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset
+dataset/raw/
+dataset/processed/
+dataset/
+
+# Modèles entraînés
+models/*.h5
+models/*.keras
+models/*.weights.h5
+models/checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
